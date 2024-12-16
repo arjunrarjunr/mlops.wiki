@@ -21,3 +21,5 @@ Previous Generation | M1, C4, R3 | Older instance types maintained for legacy ap
 
 
 You can explore detailed specifications and compare instance types using the [[EC2 Instance Types Guide](https://aws.amazon.com/ec2/instance-types/)](https://aws.amazon.com/ec2/instance-types/) and filter options for your workload requirements, such as processor type, memory, and network performance.
+
+![Screenshot from 2024-12-16 09-47-09](https://github.com/user-attachments/assets/f68d8ee8-59d0-44f7-9da2-5d6a663f2768)
